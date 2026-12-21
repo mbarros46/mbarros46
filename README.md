@@ -1,6 +1,6 @@
 # Miguel Barros Ramos
 
-**Engineering Analyst @ Itaú Unibanco | Backend & Data Engineering | Python · Java · AWS**
+**Engineering Analyst @ Itaú Unibanco | Backend, IA Engineer | Python · Java · AWS**
 
 Building APIs and ETL/data pipelines on AWS at one of Latin America's largest banks. Graduated in Systems Analysis and Development at FIAP. Focused on scalable backend systems, data engineering, and applied AI, with a continuous-learning mindset.
 
